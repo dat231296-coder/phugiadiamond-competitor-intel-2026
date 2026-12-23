@@ -5,20 +5,24 @@ window.PORTAL_CONTENT = {
     "verdict": "100% nội dung Phú Gia Diamond tuân thủ chuẩn bán lẻ B2C minh bạch: chốt cài Bạc S925 + tặng kèm nút silicon chống rơi (tuyệt đối KHÔNG ghi \"chốt vặn xoắn\"), chỉ dùng giá niêm yết thật và bằng chứng test bút/GRA thật.",
     "docFacts": [
       {
-        "title": "Bông nụ 4 chấu Moissanite S925",
-        "desc": "4.0ly (249K/519K) · 4.5ly (269K/559K) · 5.0ly Best Seller (279K/599K) · 6.0ly (399K/769K) · 7.0ly (529K/1.049K) · 7.5ly (649K/1.179K)."
+        "title": "1. Bông tai (2 dòng: Mira 4 chấu · Tira 6 chấu)",
+        "desc": "Mira 4 chấu (361K–941K/chiếc · 753K–1.710K/đôi; KM 249K–1.179K) · Tira 6 chấu (391K–884K/chiếc · 754K–1.737K/đôi; KM 270K–1.198K — 467 đã bán 5.0★)."
       },
       {
-        "title": "Bông nụ 6 chấu Moissanite S925",
-        "desc": "4mm (270K/520K) · 5mm (310K/600K) · 6mm (460K/900K) · 6.3mm (480K/940K) · 7mm (560K/1.099K) · 8mm (610K/1.198K) — 467 đã bán · 5.0★."
+        "title": "2. Nhẫn thiết kế (11 mẫu N01–N09, MSN04)",
+        "desc": "Nhẫn nam bản rộng N02 (1.310K) + 10 mẫu nhẫn nữ viên 5–6ly giá niêm yết 449K – 699K (3 mẫu liên hệ báo giá)."
       },
       {
-        "title": "Lắc tay Bạc Ta 950 Cỏ 4 Lá",
-        "desc": "Đồng giá 699.999₫ (4 màu Đen/Trắng/Đỏ/Xanh, dài 195mm, khóa S chỉnh size) — 102 đã bán · 5.0★."
+        "title": "3. Lắc tay Cỏ 4 Lá (Clover 950 — 1 mẫu)",
+        "desc": "Niêm yết 1.015.000₫ (KM 699.999₫ · 102 đã bán 5.0★), chất liệu Bạc Ta 950, màu Đỏ/Trắng/Xanh đậm/Đen."
       },
       {
-        "title": "Quy chuẩn vận hành",
-        "desc": "Chỉ bán lẻ B2C (không nhận sỉ) · Freeship khi mua 1 đôi/lắc tay · Mở hộp kiểm tra & test bút trước thanh toán."
+        "title": "4. Dây chuyền Bạc 925 (11 mẫu 45cm)",
+        "desc": "Dây mảnh 470K–620K (B7, B9, B13, A13, A14, A20) · Dây bản lớn & vân xoắn 1.180K–2.847K (B12, Mau04, Mau06, E2, E3)."
+      },
+      {
+        "title": "5. Mặt dây chuyền đính đá / Moissanite (8 mẫu — Ngách xanh #1)",
+        "desc": "M149 (892K), M143 (1.062K), M411 (1.140K), M40 (1.180K), M142 (1.290K), Moissanite 8ly (1.310K), M145 (1.415K), M144 (1.827K) — 0 ads đối thủ Moissanite nữ toàn VN!"
       }
     ],
     "forbidden": [
@@ -476,26 +480,26 @@ window.PORTAL_CONTENT = {
     "kpis": [
       {
         "label": "Quay Dọc 9:16",
-        "val": "91,1%",
-        "sub": "41/45 MP4 (97,8% dọc)",
+        "val": "83,3%",
+        "sub": "50/60 MP4 toàn VN",
         "cls": ""
       },
       {
-        "label": "Thời Lượng Vàng",
-        "val": "15–29s",
-        "sub": "Trung vị thắng: 29,6s",
+        "label": "Thời Lượng Thắng",
+        "val": "28s",
+        "sub": "Trung vị nhóm ≥30d (0 clip)",
         "cls": "gold"
       },
       {
         "label": "Có Âm Thanh",
         "val": "100%",
-        "sub": "45/45 MP4 có nhạc/thoại",
+        "sub": "60 MP4 lưu nội bộ",
         "cls": ""
       },
       {
-        "label": "Ngách Lắc Tay",
+        "label": "Mặt Dây Moissanite",
         "val": "0 ads",
-        "sub": "Trống hoàn toàn Mois VN",
+        "sub": "Ngách xanh nhất (8 mẫu shop)",
         "cls": "red"
       }
     ],
@@ -507,13 +511,22 @@ window.PORTAL_CONTENT = {
     ],
     "top12Watched": [
       {
+        "id": "773039072366311",
+        "page": "Trang Sức Luxury 2",
+        "niche": "lac_tay",
+        "stat": "0d × 1v · 23s",
+        "hook": "🎁Shop đang sale 50%, chỉ còn 185k 1 dây và miễn phí ship. — ✅lắc tay cỏ 4 lá, rất đẹp và sang trọng, quý phái. Đeo đi dự tiệc, đi chơi, hẹn",
+        "learn": "Quay dọc 9:16 macro bắn lửa 7 màu trong 3s đầu, âm thanh sang trọng.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
+      },
+      {
         "id": "2405673199866472",
         "page": "LÊ Studio",
         "niche": "bo_trang_suc",
         "stat": "0d × 1v · 75s",
         "hook": "Kim cương moissanite Mỹ mua 2 tặng 1 có giấy kiểm định quốc tế , có mã cạnh từng viên. Thay hột chủ miễn phí công 0911787237",
-        "learn": "Quay dọc 9:16 cận cảnh viên đá bắn lửa 7 màu trong 3 giây đầu, nhạc nền sang trọng, chuyển cảnh nhanh.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
+        "learn": "Chèn text giá / phân khúc rõ ràng để tách khỏi hàng xi 49K–99K.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
       },
       {
         "id": "2032800620621637",
@@ -521,8 +534,8 @@ window.PORTAL_CONTENT = {
         "niche": "bo_trang_suc",
         "stat": "0d × 1v · 73s",
         "hook": "DuyKhương chuyên cung cấp sỉ lẻ đá trang sức CZ Preciosa, Xoàn Nam Phi, Kim cương Moissanite, Labgrown Diamond nuôi cấy, gia công nữ trang c",
-        "learn": "Chèn chữ to rõ tầm giá / ưu đãi ngay trên màn hình giúp lọc khách đúng ngân sách ngay trước khi bấm nhắn tin.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
+        "learn": "Gắn mã sản phẩm ngắn + CTA nhắn tin nhận ảnh thật & kiểm định.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
       },
       {
         "id": "1705459960481696",
@@ -530,8 +543,8 @@ window.PORTAL_CONTENT = {
         "niche": "nhan",
         "stat": "0d × 1v · 23s",
         "hook": "Nhẫn Nam Hào Khí tôn vinh bản lĩnh và vị thế quý ông qua ngôn ngữ thiết kế mạnh mẽ, dứt khoát. Nhẫn được chế tác riêng theo yêu cầu với vàng",
-        "learn": "Gắn mã sản phẩm ngắn gọn + kêu gọi nhắn tin nhận ảnh đeo thật và kiểm định GRA.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
+        "learn": "Quay dọc 9:16 macro bắn lửa 7 màu trong 3s đầu, âm thanh sang trọng.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
       },
       {
         "id": "1377004704237613",
@@ -539,8 +552,8 @@ window.PORTAL_CONTENT = {
         "niche": "nhan",
         "stat": "0d × 1v · 46s",
         "hook": "💎 Nhẫn Moissanite – Phiên bản tiết kiệm thay thế kim cương — Moissanite là loại đá có độ lấp lánh và ánh lửa giống kim cương tới 95%, nhưng",
-        "learn": "Quay dọc 9:16 cận cảnh viên đá bắn lửa 7 màu trong 3 giây đầu, nhạc nền sang trọng, chuyển cảnh nhanh.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
+        "learn": "Chèn text giá / phân khúc rõ ràng để tách khỏi hàng xi 49K–99K.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
       },
       {
         "id": "1078490331192964",
@@ -548,8 +561,8 @@ window.PORTAL_CONTENT = {
         "niche": "day_chuyen",
         "stat": "0d × 1v · 20s",
         "hook": "Phụ nữ nhất định phải có ít nhất một chiếc dây chuyền Moissanite. #K401 #A4 #C #moissanite #daychuyennu",
-        "learn": "Chèn chữ to rõ tầm giá / ưu đãi ngay trên màn hình giúp lọc khách đúng ngân sách ngay trước khi bấm nhắn tin.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
+        "learn": "Gắn mã sản phẩm ngắn + CTA nhắn tin nhận ảnh thật & kiểm định.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
       },
       {
         "id": "2154009268874677",
@@ -557,8 +570,17 @@ window.PORTAL_CONTENT = {
         "niche": "day_chuyen",
         "stat": "0d × 1v · 39s",
         "hook": "DÂY CHUYỀN KIM CƯƠNG MOISSANITE AURA – Vầng sáng kiêu sa trên từng chuyển động ✨✨✨ — Aura được thiết kế với mặt dây tròn tinh xảo, nổi bật b",
-        "learn": "Gắn mã sản phẩm ngắn gọn + kêu gọi nhắn tin nhận ảnh đeo thật và kiểm định GRA.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
+        "learn": "Quay dọc 9:16 macro bắn lửa 7 màu trong 3s đầu, âm thanh sang trọng.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
+      },
+      {
+        "id": "995887716869168",
+        "page": "Cara Luna Vietnam",
+        "niche": "day_chuyen",
+        "stat": "0d × 1v · 23s",
+        "hook": "Box quà tặng tinh tế, ngọt ngào bất ngờ dành cho nàng yêu. 💝 — ✨ Dây Chuyền Bạc 925 Nơ Đính Đá Bow Tie Necklace",
+        "learn": "Chèn text giá / phân khúc rõ ràng để tách khỏi hàng xi 49K–99K.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
       },
       {
         "id": "1661877195606637",
@@ -566,8 +588,8 @@ window.PORTAL_CONTENT = {
         "niche": "bong_tai",
         "stat": "0d × 1v · 21s",
         "hook": "Bông tai moissanite #k207 #a4 #B0050 #c #bacnu",
-        "learn": "Quay dọc 9:16 cận cảnh viên đá bắn lửa 7 màu trong 3 giây đầu, nhạc nền sang trọng, chuyển cảnh nhanh.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
+        "learn": "Gắn mã sản phẩm ngắn + CTA nhắn tin nhận ảnh thật & kiểm định.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
       },
       {
         "id": "2118524192116759",
@@ -575,8 +597,8 @@ window.PORTAL_CONTENT = {
         "niche": "nhan",
         "stat": "0d × 1v · 28s",
         "hook": "Mẫu nhẫn Cầu vồng với vô vàn những phiên bản phối màu đa dạng theo yêu cầu 🌈✨ — Chất liệu:",
-        "learn": "Chèn chữ to rõ tầm giá / ưu đãi ngay trên màn hình giúp lọc khách đúng ngân sách ngay trước khi bấm nhắn tin.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
+        "learn": "Quay dọc 9:16 macro bắn lửa 7 màu trong 3s đầu, âm thanh sang trọng.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
       },
       {
         "id": "1010129508802312",
@@ -584,35 +606,17 @@ window.PORTAL_CONTENT = {
         "niche": "bong_tai",
         "stat": "0d × 1v · 8s",
         "hook": "💎 KHUYÊN TAI MOISSANITE SENA – MÓN QUÀ RỰC RỠ CHO NÀNG chỉ #249k mien ship ạ — Khuyên tai thiết kế  thanh lịch, nổi bật với viên kim cương ",
-        "learn": "Gắn mã sản phẩm ngắn gọn + kêu gọi nhắn tin nhận ảnh đeo thật và kiểm định GRA.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
+        "learn": "Chèn text giá / phân khúc rõ ràng để tách khỏi hàng xi 49K–99K.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
       },
       {
-        "id": "1669182081452285",
-        "page": "Trang Sức LiLi",
-        "niche": "bong_tai",
-        "stat": "0d × 1v · 23s",
-        "hook": "Đừng chỉ đeo đẹp mỗi ngày, hãy chọn cảm giác tỏa sáng khi nàng phối trọn bộ. Dây chuyền Moissanite, lắc tay cỏ bốn lá và bông tai Nicole giú",
-        "learn": "Quay dọc 9:16 cận cảnh viên đá bắn lửa 7 màu trong 3 giây đầu, nhạc nền sang trọng, chuyển cảnh nhanh.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
-      },
-      {
-        "id": "1897480054550759",
-        "page": "Trang Sức LiLi",
-        "niche": "nhan",
-        "stat": "0d × 1v · 36s",
-        "hook": "Chiếc nhẫn hoa hồng là biểu tượng của tình yêu vĩnh cửu và vẻ đẹp không tàn phai. Chế tác từ bạc S925 phủ bạch kim, đính kim cương Moissanit",
-        "learn": "Chèn chữ to rõ tầm giá / ưu đãi ngay trên màn hình giúp lọc khách đúng ngân sách ngay trước khi bấm nhắn tin.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
-      },
-      {
-        "id": "1471644611783560",
-        "page": "HuyK - Chế Tác Kim Hoàn",
-        "niche": "bong_tai",
-        "stat": "0d × 1v · 37s",
-        "hook": "Bông tai moissanite #k207  #A4  #C  #Huykvienchibao  #moissanite",
-        "learn": "Gắn mã sản phẩm ngắn gọn + kêu gọi nhắn tin nhận ảnh đeo thật và kiểm định GRA.",
-        "avoid": "Không chạy mồi giá 99K gây sốc giá khi chốt 599K–699K; không dùng ảnh mạng mờ thiếu thực tế."
+        "id": "1823954538644731",
+        "page": "Lâm Oanh 3",
+        "niche": "lac_tay",
+        "stat": "0d × 1v · 19s",
+        "hook": "#49kMua 1 tặng 1 - 99k/2 lắc (1 lắc trơn + 1 lắc tay cỏ 4 lá đỏ/đen) + 20k ship — 0397.608.420",
+        "learn": "Gắn mã sản phẩm ngắn + CTA nhắn tin nhận ảnh thật & kiểm định.",
+        "avoid": "Không đua giá 49K–99K hàng xi; luôn nhấn mạnh Bạc S925/950 & kiểm hàng trước thanh toán."
       }
     ],
     "blueprints": [

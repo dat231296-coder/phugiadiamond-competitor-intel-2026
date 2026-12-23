@@ -1327,11 +1327,11 @@
 
   <div class="toast" id="toast">Đã sao chép nội dung!</div>
 
-  <script src="./data/ads_data.js?v=20261223v1"></script>
-  <script src="./data/content_data.js?v=20261223v1"></script>
-  <script src="./data/video_scripts_30d.js?v=20261223v1"></script>
-  <script src="./data/live_scripts.js?v=20261223v1"></script>
-  <script src="./data/ads_private.enc.js?v=20261223v1"></script>
+  <script src="./data/ads_data.js?v=20261223v2"></script>
+  <script src="./data/content_data.js?v=20261223v2"></script>
+  <script src="./data/video_scripts_30d.js?v=20261223v2"></script>
+  <script src="./data/live_scripts.js?v=20261223v2"></script>
+  <script src="./data/ads_private.enc.js?v=20261223v2"></script>
   <script>
     const D = window.PORTAL_DATA;
     const isMobile = window.innerWidth <= 768;
@@ -1364,7 +1364,7 @@
     document.getElementById('noticeMediaSummary').textContent = `${fmtNum(s.downloaded_thumbs || 0)} ảnh & ${fmtNum(s.downloaded_unique_videos || 0)} video MP4`;
     const kpis = [
       { label: 'Ads Đối Thủ Sạch', val: fmtNum(s.total_ads), sub: `12 ngách · ${s.total_pages} Page`, cls: '' },
-      { label: 'Lắc Tay Moissanite', val: '0 Ads', sub: 'Trắng thị trường VN — Cửa sáng', cls: 'gold' },
+      { label: 'Mặt Dây Moissanite', val: '0 Ads', sub: 'Ngách xanh #1 · 8 mẫu trên shop', cls: 'gold' },
       { label: 'Tỷ Lệ Video', val: Math.round(s.video_ads / s.total_ads * 100) + '%', sub: `Lưu ${s.downloaded_unique_videos || 0} file MP4`, cls: '' },
       { label: 'Chốt Messenger', val: Math.round(s.mess_ads / s.total_ads * 100) + '%', sub: `${s.mess_ads} Ads Gửi tin nhắn`, cls: '' },
       { label: 'Hành Trình Xanh & Cây', val: '0%', sub: '0 hãng trà làm CSR xanh/cây', cls: 'gold' },
@@ -1457,10 +1457,10 @@
 
     // 3. MARKET GAPS LIST
     const gapItems = [
-      { title: "Ngách Lắc Tay Moissanite / Bạc Ta 950 toàn VN", pct: 0, badge: "TRỐNG HOÀN TOÀN", bcls: "green", note: "0 ads đúng từ khóa Lắc tay Moissanite (chỉ 5 ads Bạc 925) — cửa sáng nhất cho Lắc tay 4 Lá 699K." },
-      { title: "Bằng chứng bán thật 569+ đơn 5.0★ từ TikTok Shop", pct: 0, badge: "VŨ KHÍ UY TÍN", bcls: "green", note: "467 đã bán 5★ (Bông 6 chấu) + 102 đã bán 5★ (Lắc tay 950) — thay thế hoàn hảo cho showroom vật lý." },
-      { title: "Ghi thẳng giá lọc khách + Test bút kêu tít tại chỗ", pct: 12, badge: "CHỐNG KHÁCH IM LẶNG", bcls: "gold", note: "Tách hẳn khỏi nhóm mồi giá 99K (Trang Sức Bảo Ngọc, Minh Châu) — lọc đúng khách có ngân sách 519K–1.199K." },
-      { title: "Quay dọc 9:16 cận cảnh Macro trên Reels", pct: 91.1, badge: "CHUẨN THẮNG", bcls: "blue", note: "41/45 MP4 đối thủ quay dọc 9:16; trên ADS 1 Reels đang rẻ gần gấp đôi Feed (10/14 đơn)." }
+      { title: "Ngách Mặt Dây Chuyền Moissanite Nữ (8 mẫu trên shop)", pct: 0, badge: "NGÁCH XANH #1", bcls: "green", note: "0 ads Mặt dây Moissanite nữ toàn VN (chỉ 6 ads mặt dây bạc tổng hợp) — ghép cùng 11 mẫu Dây 925 tạo set 1,3–2,5 triệu!" },
+      { title: "Tách phân khúc Lắc Tay Cỏ 4 Lá Bạc Ta 950 (699K–1.015K)", pct: 15, badge: "CHỐNG PHÁ GIÁ 49K", bcls: "gold", note: "Lâm Oanh đang chạy 20 ads hàng xi 49K–99K; phải nhấn mạnh Bạc Ta 950 + 102 đơn 5★ ngay 3s đầu." },
+      { title: "Bằng chứng bán thật 569+ đơn 5.0★ (Bông 6 chấu + Lắc 950)", pct: 0, badge: "VŨ KHÍ UY TÍN", bcls: "green", note: "467 đơn 5★ Tira 6 chấu + 102 đơn 5★ Lắc tay 4 Lá — thay thế showroom vật lý cực hiệu quả." },
+      { title: "Quay dọc 9:16 cận cảnh Macro trên Reels", pct: 83.3, badge: "CHUẨN THẮNG", bcls: "blue", note: "50/60 MP4 đối thủ quay dọc 9:16; trên ADS 1 Reels đang rẻ gần gấp đôi Feed." }
     ];
     document.getElementById('gapList').innerHTML = gapItems.map(g => `
       <div class="gap-item">
